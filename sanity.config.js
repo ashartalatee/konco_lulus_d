@@ -1,8 +1,7 @@
 import { defineConfig } from "sanity";
 import { structureTool } from "sanity/structure";
-import { visionTool } from "@sanity/vision";
 import { schema } from "./sanity/schemaTypes";
-import { projectId, dataset, apiVersion } from "./sanity/env";
+import { projectId, dataset } from "./sanity/env";
 
 export default defineConfig({
   name: "konco-lulus-id",
@@ -11,5 +10,5 @@ export default defineConfig({
   projectId,
   dataset,
   schema,
-  plugins: [structureTool(), visionTool({ defaultApiVersion: apiVersion })],
+  plugins: [structureTool()],
 });
