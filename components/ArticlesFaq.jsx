@@ -12,13 +12,13 @@ export default async function ArticlesFaq() {
     <section id="artikel" className="pb-14 sm:pb-16 md:pb-20">
       <div className="mx-auto grid max-w-[1200px] grid-cols-1 gap-10 px-5 sm:px-6 md:grid-cols-[1.55fr_1fr] md:gap-11 md:px-8">
         <div>
-          <div className="mb-5 flex items-baseline justify-between md:mb-[22px]">
+          <div className="mb-5 flex flex-wrap items-baseline justify-between gap-3 md:mb-[22px]">
             <h2 className="font-display text-[20px] font-extrabold text-navy-900 sm:text-[24px]">
               Artikel Terbaru
             </h2>
             <Link
               href="/artikel"
-              className="text-[13px] font-bold text-blue-600 whitespace-nowrap"
+              className="text-[14px] font-bold text-blue-600 whitespace-nowrap"
             >
               Lihat Semua Artikel &rarr;
             </Link>
@@ -36,10 +36,10 @@ export default async function ArticlesFaq() {
                     <Icon className="h-7 w-7" />
                   </div>
                   <div className="px-4 pb-[18px] pt-3.5">
-                    <h3 className="text-[14px] font-bold leading-snug text-navy-900 group-hover:text-blue-600">
+                    <h3 className="text-[15px] font-bold leading-snug text-navy-900 group-hover:text-blue-600">
                       {a.title}
                     </h3>
-                    <div className="mt-2 text-[11.5px] text-ink-soft">
+                    <div className="mt-2 text-[14px] text-ink-soft">
                       {a.date}
                     </div>
                   </div>

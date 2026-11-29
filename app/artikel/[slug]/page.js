@@ -48,13 +48,13 @@ export default async function ArtikelDetailPage({ params }) {
       <main className="mx-auto max-w-[760px] px-5 py-12 sm:px-6 sm:py-14 md:px-8">
         <Link
           href="/artikel"
-          className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-blue-600"
+          className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-blue-600"
         >
           <ArrowLeft className="h-4 w-4" />
           Kembali ke semua artikel
         </Link>
 
-        <p className="mt-6 text-[12.5px] text-ink-soft">{article.date}</p>
+        <p className="mt-6 text-[14px] text-ink-soft">{article.date}</p>
         <h1 className="mt-2 font-display text-[26px] font-extrabold leading-tight tracking-tight text-navy-900 sm:text-[32px]">
           {article.title}
         </h1>
@@ -72,7 +72,7 @@ export default async function ArtikelDetailPage({ params }) {
           </div>
         )}
 
-        <div className="mt-7 space-y-4 text-[15px] leading-relaxed text-ink">
+        <div className="mt-7 space-y-4 text-[16px] leading-relaxed text-ink">
           {article.fromCms ? (
             <PortableText value={article.body} />
           ) : (
@@ -81,14 +81,14 @@ export default async function ArtikelDetailPage({ params }) {
         </div>
 
         <div className="mt-10 flex flex-col items-start gap-3 rounded-xl border border-line bg-blue-50 p-5 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-[13.5px] text-ink">
+          <p className="text-[16px] text-ink">
             Butuh pendampingan langsung untuk bagian ini?
           </p>
           <a
             href={waLink(`Halo ${site.name}, saya baru baca artikel "${article.title}" dan ingin konsultasi.`)}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 whitespace-nowrap rounded-[10px] bg-navy-800 px-5 py-2.5 text-[13.5px] font-bold text-white hover:bg-navy-900"
+            className="inline-flex items-center gap-2 whitespace-nowrap rounded-[10px] bg-navy-800 px-5 py-2.5 text-[14px] font-bold text-white hover:bg-navy-900"
           >
             <WhatsAppIcon className="h-4 w-4" />
             Konsultasi Sekarang
@@ -105,7 +105,7 @@ export default async function ArtikelDetailPage({ params }) {
                 <li key={a.slug}>
                   <Link
                     href={`/artikel/${a.slug}`}
-                    className="text-[13.5px] font-semibold text-blue-600 hover:underline"
+                    className="text-[14px] font-semibold text-blue-600 hover:underline"
                   >
                     {a.title}
                   </Link>

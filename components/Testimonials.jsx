@@ -6,7 +6,7 @@ export default function Testimonials() {
   return (
     <section id="testimoni" className="py-14 sm:py-16 md:py-20">
       <div className="mx-auto max-w-[1200px] px-5 sm:px-6 md:px-8">
-        <p className="flex items-center gap-2 text-[13px] font-bold uppercase tracking-[.08em] text-blue-600">
+        <p className="flex items-center gap-2 text-[14px] font-bold uppercase tracking-[.08em] text-blue-600">
           <span className="inline-block h-[3px] w-[22px] rounded bg-gold" />
           Testimoni
         </p>
@@ -23,7 +23,7 @@ export default function Testimonials() {
               >
                 &ldquo;
               </div>
-              <p className="mt-3.5 text-[14px] leading-relaxed text-white/85">
+              <p className="mt-3.5 text-[16px] leading-relaxed text-white/85">
                 Terima kasih kepada semua mahasiswa yang telah percaya dan
                 berhasil menyelesaikan penelitiannya bersama {site.name}.
               </p>
@@ -32,7 +32,7 @@ export default function Testimonials() {
               href={waLink(`Halo, saya ingin bertanya tentang testimoni ${site.name}.`)}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-6 inline-flex items-center justify-center self-start rounded-[10px] bg-white px-5 py-3 text-[14px] font-bold text-navy-800 transition-colors hover:bg-blue-100"
+              className="mt-6 inline-flex min-h-[44px] items-center justify-center self-start rounded-[10px] bg-white px-5 py-3 text-[14px] font-bold text-navy-800 transition-colors hover:bg-blue-100"
             >
               Lihat Semua Testimoni
             </a>
@@ -54,13 +54,13 @@ export default function Testimonials() {
                     ))}
                   </div>
                 </div>
-                <blockquote className="mt-3.5 text-[13.3px] italic leading-relaxed text-ink">
+                <blockquote className="mt-3.5 text-[14px] italic leading-relaxed text-ink">
                   &ldquo;{t.quote}&rdquo;
                 </blockquote>
-                <div className="mt-3 text-[13px] font-bold text-navy-900">
+                <div className="mt-3 text-[14px] font-bold text-navy-900">
                   — {t.name}
                 </div>
-                <div className="text-[11.5px] text-ink-soft">{t.role}</div>
+                <div className="text-[14px] text-ink-soft">{t.role}</div>
               </div>
             ))}
           </div>

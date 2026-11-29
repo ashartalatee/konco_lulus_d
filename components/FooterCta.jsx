@@ -9,7 +9,7 @@ export default function FooterCta() {
           <h3 className="font-display text-[19px] font-extrabold text-white sm:text-[20px]">
             Masih bingung memulai skripsi?
           </h3>
-          <p className="mt-1.5 text-[14px] text-white/70">
+          <p className="mt-1.5 text-[16px] text-white/75">
             Konsultasikan penelitian Anda bersama {site.name}.
           </p>
         </div>

@@ -24,14 +24,14 @@ export default async function ArtikelListPage() {
     <>
       <Header />
       <main className="mx-auto max-w-[900px] px-5 py-14 sm:px-6 sm:py-16 md:px-8">
-        <p className="flex items-center gap-2 text-[13px] font-bold uppercase tracking-[.08em] text-blue-600">
+        <p className="flex items-center gap-2 text-[14px] font-bold uppercase tracking-[.08em] text-blue-600">
           <span className="inline-block h-[3px] w-[22px] rounded bg-gold" />
           Artikel
         </p>
         <h1 className="mt-2 font-display text-[28px] font-extrabold tracking-tight text-navy-900 sm:text-[34px]">
           Artikel {site.name}
         </h1>
-        <p className="mt-3 max-w-[560px] text-[15px] text-ink-soft">
+        <p className="mt-3 max-w-[560px] text-[16px] leading-relaxed text-ink-soft">
           Tips dan panduan seputar penelitian, penyusunan skripsi, hingga
           persiapan sidang.
         </p>
@@ -60,17 +60,17 @@ export default async function ArtikelListPage() {
                   )}
                 </div>
                 <div className="px-5 pb-5 pt-4">
-                  <h2 className="text-[15px] font-bold leading-snug text-navy-900">
+                  <h2 className="text-[16px] font-bold leading-snug text-navy-900">
                     {a.title}
                   </h2>
                   {a.excerpt && (
-                    <p className="mt-2 line-clamp-2 text-[13px] text-ink-soft">
+                    <p className="mt-2 line-clamp-2 text-[14px] leading-relaxed text-ink-soft">
                       {a.excerpt}
                     </p>
                   )}
                   <div className="mt-3 flex items-center justify-between">
-                    <span className="text-[11.5px] text-ink-soft">{a.date}</span>
-                    <span className="flex items-center gap-1 text-[12.5px] font-bold text-blue-600">
+                    <span className="text-[14px] text-ink-soft">{a.date}</span>
+                    <span className="flex items-center gap-1 text-[14px] font-bold text-blue-600">
                       Baca
                       <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
                     </span>

@@ -17,14 +17,14 @@ export default function TentangPage() {
       <Header />
       <main>
         <section className="mx-auto max-w-[840px] px-5 py-12 sm:px-6 sm:py-14 md:px-8">
-          <p className="flex items-center gap-2 text-[13px] font-bold uppercase tracking-[.08em] text-blue-600">
+          <p className="flex items-center gap-2 text-[14px] font-bold uppercase tracking-[.08em] text-blue-600">
             <span className="inline-block h-[3px] w-[22px] rounded bg-gold" />
             Tentang Kami
           </p>
           <h1 className="mt-2 font-display text-[28px] font-extrabold tracking-tight text-navy-900 sm:text-[34px]">
             Partner Akademik untuk Perjalanan Skripsi Anda
           </h1>
-          <p className="mt-4 max-w-[620px] text-[15px] leading-relaxed text-ink-soft">
+          <p className="mt-4 max-w-[620px] text-[16px] leading-relaxed text-ink-soft">
             {site.name} hadir untuk mahasiswa yang butuh arah yang jelas dalam
             mengerjakan penelitian — mulai dari menentukan judul, menyusun
             proposal, mengolah data, sampai siap menghadapi sidang. Kami
@@ -32,17 +32,22 @@ export default function TentangPage() {
             bukan sekadar menyerahkan dan menerima hasil jadi.
           </p>
 
-          <div className="mt-8 grid grid-cols-3 gap-4 rounded-xl border border-line p-5 sm:p-6">
+          <div className="mt-8 grid grid-cols-1 divide-y divide-line rounded-xl border border-line px-4 py-1 sm:grid-cols-3 sm:divide-x sm:divide-y-0 sm:px-0 sm:py-5">
             {heroStats.map(({ icon: Icon, num, label }) => (
-              <div key={label} className="text-center">
-                <span className="mx-auto flex h-9 w-9 items-center justify-center rounded-full bg-blue-100 text-blue-600">
+              <div
+                key={label}
+                className="flex items-center gap-3.5 py-3 text-left sm:block sm:px-4 sm:py-0 sm:text-center"
+              >
+                <span className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-blue-100 text-blue-600 sm:mx-auto">
                   <Icon className="h-4 w-4" />
                 </span>
-                <div className="mt-2 font-display text-[16px] font-extrabold text-navy-900 sm:text-[18px]">
-                  {num}
-                </div>
-                <div className="mt-0.5 text-[11px] leading-tight text-ink-soft sm:text-[12px]">
-                  {label}
+                <div className="min-w-0 sm:mt-2">
+                  <div className="font-display text-[16px] font-extrabold text-navy-900 sm:text-[18px]">
+                    {num}
+                  </div>
+                  <div className="mt-0.5 text-[14px] leading-tight text-ink-soft">
+                    {label}
+                  </div>
                 </div>
               </div>
             ))}
@@ -54,7 +59,7 @@ export default function TentangPage() {
             <h2 className="font-display text-[20px] font-extrabold text-navy-900 sm:text-[24px]">
               Prinsip Kami
             </h2>
-            <p className="mt-2 max-w-[600px] text-[14px] text-ink-soft">
+            <p className="mt-2 max-w-[600px] text-[16px] leading-relaxed text-ink-soft">
               Pendampingan yang kami berikan berpegang pada satu batas yang
               jelas: kami membantu Anda memahami dan mengerjakan penelitian
               sendiri, bukan mengerjakannya untuk Anda.
@@ -66,10 +71,10 @@ export default function TentangPage() {
                     <Icon className="h-[18px] w-[18px]" />
                   </span>
                   <div>
-                    <h3 className="font-display text-[14.5px] font-bold text-navy-900">
+                    <h3 className="font-display text-[15px] font-bold text-navy-900">
                       {title}
                     </h3>
-                    <p className="mt-1 text-[13.3px] text-ink-soft">{desc}</p>
+                    <p className="mt-1 text-[14px] leading-relaxed text-ink-soft">{desc}</p>
                   </div>
                 </div>
               ))}
@@ -95,10 +100,10 @@ export default function TentangPage() {
               <div className="font-display text-[16px] font-bold text-navy-900">
                 {consultant.name}
               </div>
-              <div className="mt-0.5 text-[13.5px] text-ink-soft">
+              <div className="mt-0.5 text-[14px] text-ink-soft">
                 {consultant.role}
               </div>
-              <p className="mt-2.5 text-[13.5px] leading-relaxed text-ink-soft">
+              <p className="mt-2.5 text-[14px] leading-relaxed text-ink-soft">
                 Menemani mahasiswa berdiskusi soal arah penelitian, membaca
                 data, dan mempersiapkan diri menghadapi dosen pembimbing
                 maupun penguji.
@@ -113,7 +118,7 @@ export default function TentangPage() {
               <h2 className="font-display text-[18px] font-extrabold sm:text-[20px]">
                 Ingin ngobrol dulu soal penelitian Anda?
               </h2>
-              <p className="mt-1.5 text-[13.5px] text-white/70">
+              <p className="mt-1.5 text-[16px] text-white/75">
                 Ceritakan kebutuhan Anda, kami bantu carikan langkah yang
                 paling pas.
               </p>

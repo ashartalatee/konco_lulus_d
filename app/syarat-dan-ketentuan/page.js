@@ -13,18 +13,18 @@ export default function SyaratKetentuanPage() {
     <>
       <Header />
       <main className="mx-auto max-w-[760px] px-5 py-12 sm:px-6 sm:py-14 md:px-8">
-        <p className="text-[12.5px] text-ink-soft">
+        <p className="text-[14px] text-ink-soft">
           Terakhir diperbarui: 2 Agustus 2026
         </p>
         <h1 className="mt-2 font-display text-[26px] font-extrabold tracking-tight text-navy-900 sm:text-[32px]">
           Syarat &amp; Ketentuan
         </h1>
-        <p className="mt-4 text-[15px] leading-relaxed text-ink-soft">
+        <p className="mt-4 text-[16px] leading-relaxed text-ink-soft">
           Dengan menggunakan layanan {site.name}, Anda dianggap telah membaca
           dan menyetujui syarat serta ketentuan berikut.
         </p>
 
-        <div className="mt-8 space-y-8 text-[15px] leading-relaxed text-ink">
+        <div className="mt-8 space-y-8 text-[16px] leading-relaxed text-ink">
           <section>
             <h2 className="font-display text-[17px] font-bold text-navy-900">
               1. Sifat Layanan
@@ -66,7 +66,7 @@ export default function SyaratKetentuanPage() {
               pada saat pemesanan dilakukan, kecuali disepakati lain secara
               tertulis antara klien dan {site.name}.
             </p>
-            <div className="mt-3 rounded-lg border border-dashed border-line bg-blue-50 p-4 text-[13.5px] text-ink-soft">
+            <div className="mt-3 rounded-lg border border-dashed border-line bg-blue-50 p-4 text-[14px] text-ink-soft">
               <strong className="text-ink">Catatan untuk pemilik website:</strong>{" "}
               bagian metode pembayaran, kebijakan pembatalan, dan kebijakan
               refund sengaja belum saya isi di sini — ini kebijakan bisnis
@@ -138,7 +138,7 @@ export default function SyaratKetentuanPage() {
           </section>
         </div>
 
-        <div className="mt-10 rounded-lg border border-dashed border-line p-4 text-[13px] text-ink-soft">
+        <div className="mt-10 rounded-lg border border-dashed border-line p-4 text-[14px] text-ink-soft">
           Dokumen ini adalah draf awal yang wajar untuk usaha jasa
           pendampingan skala kecil, bukan nasihat hukum resmi. Untuk
           kepastian hukum penuh (terutama soal kebijakan refund/pembatalan),

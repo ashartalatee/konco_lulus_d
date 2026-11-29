@@ -18,11 +18,11 @@ export default function Hero() {
         aria-hidden="true"
       />
       <div className="mx-auto grid max-w-[1200px] grid-cols-1 items-center gap-8 px-5 sm:px-6 md:grid-cols-[1.05fr_.95fr] md:gap-12 md:px-8">
-        <div className="order-2 md:order-1">
+        <div>
           <h1 className="font-display text-[29px] font-extrabold leading-[1.18] tracking-tight text-navy-900 sm:text-[38px] md:text-[47px] md:leading-[1.12]">
             Pendampingan Penelitian &amp; Skripsi Secara Profesional
           </h1>
-          <p className="mt-5 max-w-[480px] text-[15px] text-ink-soft sm:text-[16.5px]">
+          <p className="mt-5 max-w-[480px] text-[16px] leading-relaxed text-ink-soft sm:text-[16.5px]">
             {site.description}
           </p>
 
@@ -31,14 +31,14 @@ export default function Hero() {
               href={waLink(`Halo ${site.name}, saya ingin konsultasi.`)}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-[10px] bg-navy-800 px-6 py-3.5 text-[15px] font-bold text-white transition-transform hover:-translate-y-0.5 hover:bg-navy-900"
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[10px] bg-navy-800 px-6 py-3.5 text-[15px] font-bold text-white transition-transform hover:-translate-y-0.5 hover:bg-navy-900"
             >
               <WhatsAppIcon className="h-4 w-4" />
               Konsultasi Sekarang
             </a>
             <a
               href="#layanan"
-              className="inline-flex items-center justify-center gap-2 rounded-[10px] border-2 border-navy-800 px-6 py-3.5 text-[15px] font-bold text-navy-800 transition-colors hover:bg-blue-50"
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[10px] border-2 border-navy-800 px-6 py-3.5 text-[15px] font-bold text-navy-800 transition-colors hover:bg-blue-50"
             >
               Lihat Layanan
             </a>
@@ -54,7 +54,7 @@ export default function Hero() {
                   <div className="font-display text-[18px] font-extrabold text-navy-900 sm:text-[19px]">
                     {num}
                   </div>
-                  <div className="text-[12.5px] leading-tight text-ink-soft">
+                  <div className="text-[14px] leading-tight text-ink-soft">
                     {label}
                   </div>
                 </div>
@@ -63,7 +63,7 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="relative order-1 mx-auto w-full max-w-[340px] px-2 pb-8 md:order-2">
+        <div className="relative mx-auto w-full max-w-[340px] px-2 pb-8">
           <div
             className="absolute right-0 top-0 -z-10 aspect-square w-[88%] max-w-[340px] rounded-full bg-gradient-to-br from-blue-100 to-[#dbe9fa]"
             aria-hidden="true"
@@ -78,17 +78,17 @@ export default function Hero() {
               priority
             />
           </div>
-          <div className="absolute bottom-5 right-0 z-10 flex w-[min(250px,78%)] items-center gap-3 rounded-[14px] bg-white p-3.5 shadow-card">
+          <div className="absolute bottom-5 right-0 z-10 flex w-[min(260px,82%)] items-center gap-3 rounded-[14px] bg-white p-3.5 shadow-card">
             <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full bg-blue-100 text-blue-600">
               <svg viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor">
                 <path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-4.4 0-8 2.24-8 5v1a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-1c0-2.76-3.6-5-8-5z" />
               </svg>
             </span>
             <div>
-              <div className="text-[13.5px] font-bold text-navy-900">
+              <div className="text-[14px] font-bold text-navy-900">
                 {consultant.name}
               </div>
-              <div className="mt-0.5 text-[11.5px] leading-snug text-ink-soft">
+              <div className="mt-0.5 text-[14px] leading-snug text-ink-soft">
                 {consultant.role}
               </div>
             </div>

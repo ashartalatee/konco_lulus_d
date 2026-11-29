@@ -18,7 +18,7 @@ export default function FaqAccordion() {
           >
             <button
               type="button"
-              className="flex w-full items-center justify-between px-4 py-4 text-left text-[14px] font-semibold text-navy-900 sm:px-[18px]"
+              className="flex min-h-[44px] w-full items-center justify-between gap-3 px-4 py-4 text-left text-[15px] font-semibold text-navy-900 sm:px-[18px]"
               aria-expanded={isOpen}
               onClick={() => setOpenIndex(isOpen ? null : i)}
             >
@@ -30,7 +30,7 @@ export default function FaqAccordion() {
               />
             </button>
             <div
-              className="grid text-[13.3px] text-ink-soft transition-all duration-200"
+              className="grid text-[14px] leading-relaxed text-ink-soft transition-all duration-200"
               style={{
                 gridTemplateRows: isOpen ? "1fr" : "0fr",
               }}

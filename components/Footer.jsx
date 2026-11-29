@@ -11,7 +11,7 @@ export default function Footer() {
   return (
     <footer id="kontak" className="bg-navy-900 pb-6 pt-12 text-white/75 sm:pt-14">
       <div className="mx-auto max-w-[1200px] px-5 sm:px-6 md:px-8">
-        <div className="grid grid-cols-1 gap-9 border-b border-white/10 pb-8 sm:grid-cols-2 md:grid-cols-[1.2fr_1fr_1fr] md:gap-10 md:pb-8">
+        <div className="grid grid-cols-1 gap-9 border-b border-white/10 pb-8 sm:grid-cols-2 md:grid-cols-[1.15fr_1.1fr_0.75fr] md:gap-8 md:pb-8">
           <div>
             <div className="flex items-center gap-3">
               <span className="relative h-11 w-11 flex-shrink-0 overflow-hidden rounded-[11px] ring-1 ring-white/10">
@@ -25,7 +25,7 @@ export default function Footer() {
               </span>
               <BrandWordmark variant="dark" />
             </div>
-            <p className="mt-3.5 max-w-[280px] text-[13px] leading-relaxed">
+            <p className="mt-3.5 max-w-[280px] text-[14px] leading-relaxed">
               Partner akademik untuk membantu Anda meneliti, menulis, dan siap
               menghadapi sidang.
             </p>
@@ -70,19 +70,19 @@ export default function Footer() {
               Hubungi Kami
             </h4>
             <ul className="space-y-2.5">
-              <li className="flex items-start gap-2.5 text-[13.5px]">
+              <li className="flex items-start gap-2.5 text-[14px]">
                 <Phone className="mt-0.5 h-4 w-4 flex-shrink-0 text-gold" />
                 {site.phoneDisplay}
               </li>
-              <li className="flex items-start gap-2.5 text-[13.5px]">
+              <li className="flex items-start gap-2.5 text-[14px]">
                 <Instagram className="mt-0.5 h-4 w-4 flex-shrink-0 text-gold" />
                 {site.instagram}
               </li>
-              <li className="flex items-start gap-2.5 text-[13.5px] break-all">
+              <li className="flex items-start gap-2.5 text-[14px] break-all">
                 <Mail className="mt-0.5 h-4 w-4 flex-shrink-0 text-gold" />
                 {site.email}
               </li>
-              <li className="flex items-start gap-2.5 text-[13.5px]">
+              <li className="flex items-start gap-2.5 text-[14px]">
                 <MapPin className="mt-0.5 h-4 w-4 flex-shrink-0 text-gold" />
                 {site.locationLabel}
               </li>
@@ -98,7 +98,7 @@ export default function Footer() {
                 .filter((l) => ["/#layanan", "/artikel", "/#testimoni", "/#kontak"].includes(l.href))
                 .map((l) => (
                   <li key={l.href}>
-                    <Link href={l.href} className="text-[13.5px] hover:text-white">
+                    <Link href={l.href} className="text-[14px] hover:text-white">
                       {l.label}
                     </Link>
                   </li>
@@ -107,7 +107,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="flex flex-col items-start gap-2.5 pt-5 text-[12.5px] sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col items-start gap-2.5 pt-5 text-[14px] sm:flex-row sm:items-center sm:justify-between">
           <span>
             © {year} {site.name}. All Rights Reserved.
           </span>

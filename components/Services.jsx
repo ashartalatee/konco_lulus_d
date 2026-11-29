@@ -4,7 +4,7 @@ export default function Services() {
   return (
     <section id="layanan" className="py-14 sm:py-16 md:py-20">
       <div className="mx-auto max-w-[1200px] px-5 sm:px-6 md:px-8">
-        <p className="flex items-center justify-center gap-2 text-[13px] font-bold uppercase tracking-[.08em] text-blue-600">
+        <p className="flex items-center justify-center gap-2 text-[14px] font-bold uppercase tracking-[.08em] text-blue-600">
           <span className="inline-block h-[3px] w-[22px] rounded bg-gold" />
           Layanan
         </p>
@@ -24,8 +24,8 @@ export default function Services() {
               <h3 className="font-display text-[16.5px] font-bold text-navy-900 sm:text-[17px]">
                 {title}
               </h3>
-              <p className="mt-2 text-[13.5px] text-ink-soft">{desc}</p>
-              <div className="mt-4 text-[11px] text-ink-soft">
+              <p className="mt-2 text-[14px] leading-relaxed text-ink-soft">{desc}</p>
+              <div className="mt-4 text-[14px] text-ink-soft">
                 {priceLabel}
                 <strong className="mt-0.5 block font-display text-[19px] text-navy-900">
                   {price}

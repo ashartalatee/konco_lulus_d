@@ -13,19 +13,19 @@ export default function KebijakanPrivasiPage() {
     <>
       <Header />
       <main className="mx-auto max-w-[760px] px-5 py-12 sm:px-6 sm:py-14 md:px-8">
-        <p className="text-[12.5px] text-ink-soft">
+        <p className="text-[14px] text-ink-soft">
           Terakhir diperbarui: 2 Agustus 2026
         </p>
         <h1 className="mt-2 font-display text-[26px] font-extrabold tracking-tight text-navy-900 sm:text-[32px]">
           Kebijakan Privasi
         </h1>
-        <p className="mt-4 text-[15px] leading-relaxed text-ink-soft">
+        <p className="mt-4 text-[16px] leading-relaxed text-ink-soft">
           Halaman ini menjelaskan data apa saja yang kami kumpulkan dari
           pengunjung dan calon klien {site.name}, serta bagaimana data
           tersebut digunakan.
         </p>
 
-        <div className="mt-8 space-y-8 text-[15px] leading-relaxed text-ink">
+        <div className="mt-8 space-y-8 text-[16px] leading-relaxed text-ink">
           <section>
             <h2 className="font-display text-[17px] font-bold text-navy-900">
               1. Data yang Kami Kumpulkan

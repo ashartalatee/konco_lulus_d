@@ -8,15 +8,20 @@ export default function WhyChooseUs() {
           Mengapa Memilih Kami?
         </h2>
         <div className="mt-6 grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3 md:mt-9 md:grid-cols-5 md:gap-6">
-          {whyUs.map(({ icon: Icon, title, desc }) => (
-            <div key={title} className="flex flex-col gap-3">
+          {whyUs.map(({ icon: Icon, title, desc }, i) => (
+            <div
+              key={title}
+              className={`flex flex-col gap-3 ${
+                i === whyUs.length - 1 ? "col-span-2 sm:col-span-1" : ""
+              }`}
+            >
               <span className="flex h-[46px] w-[46px] items-center justify-center rounded-xl bg-navy-800 text-white">
                 <Icon className="h-[18px] w-[18px]" />
               </span>
               <h3 className="font-display text-[15px] font-bold text-navy-900">
                 {title}
               </h3>
-              <p className="text-[13.2px] text-ink-soft">{desc}</p>
+              <p className="text-[14px] leading-relaxed text-ink-soft">{desc}</p>
             </div>
           ))}
         </div>
