@@ -16,6 +16,8 @@ import {
   GraduationCap,
   SquarePen,
   Trophy,
+  BookOpen,
+  Newspaper,
 } from "lucide-react";
 
 export const whyUs = [
@@ -64,13 +66,13 @@ export const services = [
     icon: TrendingUp,
     title: "Bimbingan Full Bab 4–5 + Data",
     desc: "Pendampingan analisis data dan penyusunan hasil penelitian.",
-    price: "Rp199.000",
+    price: "Rp299.000",
   },
   {
     icon: FileCheck2,
     title: "Bimbingan Full Bab 1–5 + Data",
     desc: "Pendampingan lengkap sampai skripsi siap diajukan.",
-    price: "Rp299.000",
+    price: "Rp499.000",
   },
   {
     icon: MessageCircle,
@@ -82,7 +84,26 @@ export const services = [
     icon: LayoutGrid,
     title: "PPT & Editing Skripsi",
     desc: "Desain PPT profesional & editing skripsi sesuai kaidah.",
-    price: "Rp29.000",
+    priceLabel: "Mulai dari",
+    price: "Rp49.000",
+  },
+  {
+    icon: BookOpen,
+    title: "Bimbingan Proposal Tesis",
+    desc: "Pendampingan penyusunan proposal tesis secara sistematis.",
+    price: "Rp349.000",
+  },
+  {
+    icon: GraduationCap,
+    title: "Bimbingan Tesis Full Bab",
+    desc: "Pendampingan tesis dari awal sampai siap diajukan.",
+    price: "Rp799.000",
+  },
+  {
+    icon: Newspaper,
+    title: "Jurnal & Artikel Ilmiah",
+    desc: "Pendampingan penulisan jurnal dan artikel ilmiah sesuai kaidah.",
+    price: "Rp199.000",
   },
 ];
 
@@ -231,6 +252,6 @@ export const heroStats = [
 ];
 
 export const consultant = {
-  name: "Kholilurrohman R, S.Sos.",
-  role: "Konsultan Akademik Konco Lulus ID",
+  name: "Kholilurrohman R",
+  role: "Co-Founder & CEO Konco Lulus Academy",
 };

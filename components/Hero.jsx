@@ -22,8 +22,8 @@ export default function Hero() {
           <h1 className="font-display text-[29px] font-extrabold leading-[1.18] tracking-tight text-navy-900 sm:text-[38px] md:text-[47px] md:leading-[1.12]">
             Pendampingan Penelitian &amp; Skripsi Secara Profesional
           </h1>
-          <p className="mt-5 max-w-[480px] text-[16px] leading-relaxed text-ink-soft sm:text-[16.5px]">
-            {site.description}
+          <p className="mt-5 max-w-[500px] text-[16px] leading-relaxed text-ink-soft sm:text-[16.5px]">
+            {site.slogan}
           </p>
 
           <div className="mt-7 flex flex-col gap-3.5 sm:flex-row">
@@ -70,7 +70,7 @@ export default function Hero() {
           />
           <div className="relative aspect-[340/410] w-full overflow-hidden rounded-[26px] bg-gradient-to-br from-navy-700 to-navy-900 shadow-card">
             <Image
-              src="/assets/konsultan.jpg"
+              src="/assets/foto-kholilurrohman.jpg"
               alt={`${consultant.name} — ${consultant.role}`}
               fill
               sizes="(max-width: 768px) 90vw, 340px"
