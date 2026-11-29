@@ -85,7 +85,7 @@ export default async function ArtikelDetailPage({ params }) {
             Butuh pendampingan langsung untuk bagian ini?
           </p>
           <a
-            href={waLink(`Halo Konco Lulus ID, saya baru baca artikel "${article.title}" dan ingin konsultasi.`)}
+            href={waLink(`Halo ${site.name}, saya baru baca artikel "${article.title}" dan ingin konsultasi.`)}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 whitespace-nowrap rounded-[10px] bg-navy-800 px-5 py-2.5 text-[13.5px] font-bold text-white hover:bg-navy-900"

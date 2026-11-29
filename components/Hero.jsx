@@ -28,7 +28,7 @@ export default function Hero() {
 
           <div className="mt-7 flex flex-col gap-3.5 sm:flex-row">
             <a
-              href={waLink("Halo Konco Lulus ID, saya ingin konsultasi.")}
+              href={waLink(`Halo ${site.name}, saya ingin konsultasi.`)}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-[10px] bg-navy-800 px-6 py-3.5 text-[15px] font-bold text-white transition-transform hover:-translate-y-0.5 hover:bg-navy-900"

@@ -5,7 +5,7 @@ import { projectId, dataset } from "./sanity/env";
 
 export default defineConfig({
   name: "konco-lulus-id",
-  title: "Konco Lulus ID — Admin Artikel",
+  title: "Konco Lulus Academy — Admin Artikel",
   basePath: "/studio",
   projectId,
   dataset,

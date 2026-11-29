@@ -2,10 +2,10 @@
 // Setelah diubah, cukup deploy ulang (git push) — tidak perlu ubah file lain.
 
 export const site = {
-  name: "Konco Lulus ID",
+  name: "Konco Lulus Academy",
   tagline: "Pendampingan Penelitian & Skripsi",
   description:
-    "Konco Lulus ID membantu mahasiswa memahami proses penelitian secara sistematis, mulai dari penentuan judul, penyusunan proposal, analisis data, hingga persiapan seminar dan sidang.",
+    "Konco Lulus Academy membantu mahasiswa memahami proses penelitian secara sistematis, mulai dari penentuan judul, penyusunan proposal, analisis data, hingga persiapan seminar dan sidang.",
   url: "https://koncolulus.id",
   email: "koncolulusid@gmail.com",
   phoneDisplay: "0852-3223-7429",

@@ -28,9 +28,13 @@ export const metadata = {
     "konsultasi skripsi",
     "pendampingan penelitian",
     "bimbingan proposal skripsi",
-    "Konco Lulus ID",
+    "Konco Lulus Academy",
   ],
   authors: [{ name: site.name }],
+  icons: {
+    icon: "/assets/logo-kl.jpg",
+    apple: "/assets/logo-kl.jpg",
+  },
   openGraph: {
     type: "website",
     locale: "id_ID",
@@ -40,9 +44,9 @@ export const metadata = {
     siteName: site.name,
     images: [
       {
-        url: "/assets/konsultan.jpg",
-        width: 1200,
-        height: 1450,
+        url: "/assets/logo-kl.jpg",
+        width: 1254,
+        height: 1254,
         alt: site.name,
       },
     ],
@@ -51,6 +55,7 @@ export const metadata = {
     card: "summary_large_image",
     title: `${site.name} — ${site.tagline}`,
     description: site.description,
+    images: ["/assets/logo-kl.jpg"],
   },
   robots: {
     index: true,

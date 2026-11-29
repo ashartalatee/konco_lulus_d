@@ -2,6 +2,7 @@ import { Phone, Instagram, Mail, MapPin, Youtube, Video } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import WhatsAppIcon from "./WhatsAppIcon";
+import BrandWordmark from "./BrandWordmark";
 import { site, navLinks, waLink } from "@/data/site";
 
 export default function Footer() {
@@ -15,19 +16,14 @@ export default function Footer() {
             <div className="flex items-center gap-3">
               <span className="relative h-11 w-11 flex-shrink-0 overflow-hidden rounded-[11px] ring-1 ring-white/10">
                 <Image
-                  src="/assets/logo-square.png"
+                  src="/assets/logo-kl.jpg"
                   alt={`Logo ${site.name}`}
                   fill
                   sizes="44px"
                   className="object-cover"
                 />
               </span>
-              <div>
-                <div className="font-display text-[16px] font-extrabold text-white">
-                  {site.name.toUpperCase()}
-                </div>
-                <div className="text-[11.5px] text-white/55">{site.tagline}</div>
-              </div>
+              <BrandWordmark variant="dark" />
             </div>
             <p className="mt-3.5 max-w-[280px] text-[13px] leading-relaxed">
               Partner akademik untuk membantu Anda meneliti, menulis, dan siap
@@ -35,7 +31,7 @@ export default function Footer() {
             </p>
             <div className="mt-4 flex gap-2.5">
               <a
-                href={waLink("Halo Konco Lulus ID, saya ingin konsultasi.")}
+                href={waLink(`Halo ${site.name}, saya ingin konsultasi.`)}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="WhatsApp"

@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Admin — Konco Lulus ID",
+  title: "Admin — Konco Lulus Academy",
   robots: { index: false, follow: false },
 };
 

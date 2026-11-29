@@ -29,7 +29,7 @@ export default async function ArtikelListPage() {
           Artikel
         </p>
         <h1 className="mt-2 font-display text-[28px] font-extrabold tracking-tight text-navy-900 sm:text-[34px]">
-          Artikel Konco Lulus ID
+          Artikel {site.name}
         </h1>
         <p className="mt-3 max-w-[560px] text-[15px] text-ink-soft">
           Tips dan panduan seputar penelitian, penyusunan skripsi, hingga

@@ -1,6 +1,6 @@
 import { Star } from "lucide-react";
 import { testimonials } from "@/data/content";
-import { waLink } from "@/data/site";
+import { site, waLink } from "@/data/site";
 
 export default function Testimonials() {
   return (
@@ -25,11 +25,11 @@ export default function Testimonials() {
               </div>
               <p className="mt-3.5 text-[14px] leading-relaxed text-white/85">
                 Terima kasih kepada semua mahasiswa yang telah percaya dan
-                berhasil menyelesaikan penelitiannya bersama Konco Lulus ID.
+                berhasil menyelesaikan penelitiannya bersama {site.name}.
               </p>
             </div>
             <a
-              href={waLink("Halo, saya ingin bertanya tentang testimoni Konco Lulus ID.")}
+              href={waLink(`Halo, saya ingin bertanya tentang testimoni ${site.name}.`)}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-6 inline-flex items-center justify-center self-start rounded-[10px] bg-white px-5 py-3 text-[14px] font-bold text-navy-800 transition-colors hover:bg-blue-100"

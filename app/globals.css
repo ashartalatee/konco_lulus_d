@@ -4,11 +4,13 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
   color: #152437;
   background: #ffffff;
+  overflow-x: clip;
 }
 
 @media (prefers-reduced-motion: reduce) {
