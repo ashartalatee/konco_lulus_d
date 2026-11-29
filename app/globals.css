@@ -31,3 +31,59 @@ button:focus-visible {
   outline-offset: 2px;
   border-radius: 4px;
 }
+
+/* Animasi masuk saat halaman dibuka (untuk bagian paling atas / hero).
+   Murni CSS, jadi tidak ada kedipan dan tetap terlihat jika JavaScript gagal. */
+@keyframes enter-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes enter-right {
+  from {
+    opacity: 0;
+    transform: translate3d(32px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.enter-up {
+  animation: enter-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.enter-right {
+  animation: enter-right 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.enter-d1 {
+  animation-delay: 100ms;
+}
+.enter-d2 {
+  animation-delay: 200ms;
+}
+.enter-d3 {
+  animation-delay: 300ms;
+}
+
+/* Di HP, semua animasi masuk dari bawah supaya tidak ada scroll horizontal. */
+@media (max-width: 767px) {
+  .enter-right {
+    animation-name: enter-up;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .enter-up,
+  .enter-right {
+    animation: none;
+  }
+}

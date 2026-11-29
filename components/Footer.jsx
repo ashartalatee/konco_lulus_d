@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import WhatsAppIcon from "./WhatsAppIcon";
 import BrandWordmark from "./BrandWordmark";
+import Reveal from "./Reveal";
 import { site, navLinks, waLink } from "@/data/site";
 
 function TikTokIcon({ className }) {
@@ -33,7 +34,7 @@ export default function Footer() {
       id="kontak"
       className="bg-gradient-to-br from-[#0237B9] to-[#0273CF] pb-6 pt-12 text-white/90 sm:pt-14"
     >
-      <div className="mx-auto max-w-[1200px] px-5 sm:px-6 md:px-8">
+      <Reveal className="mx-auto max-w-[1200px] px-5 sm:px-6 md:px-8">
         <div className="grid grid-cols-1 gap-9 border-b border-white/20 pb-8 sm:grid-cols-2 md:grid-cols-[1.15fr_1.1fr_0.75fr] md:gap-8 md:pb-8">
           <div>
             <div className="flex items-center gap-3">
@@ -133,7 +134,7 @@ export default function Footer() {
             </Link>
           </span>
         </div>
-      </div>
+      </Reveal>
     </footer>
   );
 }

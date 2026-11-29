@@ -48,7 +48,7 @@ export default async function ArtikelDetailPage({ params }) {
       <main className="mx-auto max-w-[760px] px-5 py-12 sm:px-6 sm:py-14 md:px-8">
         <Link
           href="/artikel"
-          className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-blue-600"
+          className="inline-flex min-h-[44px] items-center gap-1.5 text-[14px] font-semibold text-blue-600"
         >
           <ArrowLeft className="h-4 w-4" />
           Kembali ke semua artikel
@@ -65,7 +65,7 @@ export default async function ArtikelDetailPage({ params }) {
               src={coverSrc}
               alt={article.title}
               fill
-              sizes="760px"
+              sizes="(max-width: 768px) calc(100vw - 40px), 760px"
               className="object-cover"
               priority
             />
@@ -88,7 +88,7 @@ export default async function ArtikelDetailPage({ params }) {
             href={waLink(`Halo ${site.name}, saya baru baca artikel "${article.title}" dan ingin konsultasi.`)}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 whitespace-nowrap rounded-[10px] bg-navy-800 px-5 py-2.5 text-[14px] font-bold text-white hover:bg-navy-900"
+            className="inline-flex min-h-[44px] items-center gap-2 whitespace-nowrap rounded-[10px] bg-navy-800 px-5 py-2.5 text-[14px] font-bold text-white hover:bg-navy-900"
           >
             <WhatsAppIcon className="h-4 w-4" />
             Konsultasi Sekarang
@@ -100,12 +100,12 @@ export default async function ArtikelDetailPage({ params }) {
             <h2 className="font-display text-[16px] font-bold text-navy-900">
               Artikel lainnya
             </h2>
-            <ul className="mt-3 space-y-2.5">
+            <ul className="mt-2 space-y-1">
               {others.map((a) => (
                 <li key={a.slug}>
                   <Link
                     href={`/artikel/${a.slug}`}
-                    className="text-[14px] font-semibold text-blue-600 hover:underline"
+                    className="inline-flex min-h-[44px] items-center text-[14px] font-semibold text-blue-600 hover:underline"
                   >
                     {a.title}
                   </Link>

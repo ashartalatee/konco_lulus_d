@@ -1,4 +1,5 @@
 import { Star } from "lucide-react";
+import Reveal from "./Reveal";
 import { testimonials } from "@/data/content";
 import { site, waLink } from "@/data/site";
 
@@ -6,16 +7,21 @@ export default function Testimonials() {
   return (
     <section id="testimoni" className="py-14 sm:py-16 md:py-20">
       <div className="mx-auto max-w-[1200px] px-5 sm:px-6 md:px-8">
-        <p className="flex items-center gap-2 text-[14px] font-bold uppercase tracking-[.08em] text-blue-600">
-          <span className="inline-block h-[3px] w-[22px] rounded bg-gold" />
-          Testimoni
-        </p>
-        <h2 className="mt-2 font-display text-[26px] font-extrabold tracking-tight text-navy-900 sm:text-[30px]">
-          Testimoni Klien
-        </h2>
+        <Reveal>
+          <p className="flex items-center gap-2 text-[14px] font-bold uppercase tracking-[.08em] text-blue-600">
+            <span className="inline-block h-[3px] w-[22px] rounded bg-gold" />
+            Testimoni
+          </p>
+          <h2 className="mt-2 font-display text-[26px] font-extrabold tracking-tight text-navy-900 sm:text-[30px]">
+            Testimoni Klien
+          </h2>
+        </Reveal>
 
         <div className="mt-7 grid grid-cols-1 items-stretch gap-6 md:mt-[30px] md:grid-cols-[.9fr_2.4fr]">
-          <div className="flex flex-col justify-between rounded-[18px] bg-navy-800 p-7 text-white">
+          <Reveal
+            direction="left"
+            className="flex flex-col justify-between rounded-[18px] bg-navy-800 p-7 text-white"
+          >
             <div>
               <div
                 className="font-serif text-[34px] leading-none text-gold"
@@ -36,12 +42,14 @@ export default function Testimonials() {
             >
               Lihat Semua Testimoni
             </a>
-          </div>
+          </Reveal>
 
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            {testimonials.map((t) => (
-              <div
+            {testimonials.map((t, i) => (
+              <Reveal
                 key={t.name}
+                direction={i % 2 === 0 ? "left" : "right"}
+                delay={(i % 2) * 90}
                 className="rounded-xl border border-line p-5"
               >
                 <div className="flex items-center gap-3">
@@ -49,8 +57,8 @@ export default function Testimonials() {
                     {t.initials}
                   </span>
                   <div className="flex gap-0.5 text-gold" aria-label="Rating 5 dari 5">
-                    {Array.from({ length: 5 }).map((_, i) => (
-                      <Star key={i} className="h-3 w-3 fill-gold" />
+                    {Array.from({ length: 5 }).map((_, s) => (
+                      <Star key={s} className="h-3 w-3 fill-gold" />
                     ))}
                   </div>
                 </div>
@@ -61,7 +69,7 @@ export default function Testimonials() {
                   — {t.name}
                 </div>
                 <div className="text-[14px] text-ink-soft">{t.role}</div>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>

@@ -1,16 +1,19 @@
 import WhatsAppIcon from "./WhatsAppIcon";
+import Reveal from "./Reveal";
 import { flowSteps } from "@/data/content";
 
 export default function Flow() {
   return (
     <section id="tentang" className="bg-navy-900 py-14 text-white sm:py-16 md:py-[70px]">
       <div className="mx-auto max-w-[1200px] px-5 sm:px-6 md:px-8">
-        <h2 className="text-center font-display text-[24px] font-extrabold text-white sm:text-[28px] md:text-[30px]">
-          Alur Pendampingan
-        </h2>
-        <p className="mt-2.5 text-center text-[16px] text-white/65">
-          Enam langkah sederhana menuju skripsi yang selesai tepat waktu.
-        </p>
+        <Reveal>
+          <h2 className="text-center font-display text-[24px] font-extrabold text-white sm:text-[28px] md:text-[30px]">
+            Alur Pendampingan
+          </h2>
+          <p className="mt-2.5 text-center text-[16px] text-white/65">
+            Enam langkah sederhana menuju skripsi yang selesai tepat waktu.
+          </p>
+        </Reveal>
 
         <div className="relative mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 md:mt-[50px] md:grid-cols-3 lg:grid-cols-6 lg:gap-y-0">
           <div
@@ -24,8 +27,9 @@ export default function Flow() {
             aria-hidden="true"
           />
           {flowSteps.map(({ icon: Icon, title, desc }, i) => (
-            <div
+            <Reveal
               key={title}
+              delay={(i % 6) * 80}
               className="relative flex items-start gap-4 px-1 text-left sm:block sm:px-2.5 sm:text-center"
             >
               <div className="flex flex-shrink-0 items-center gap-2.5 sm:block">
@@ -48,7 +52,7 @@ export default function Flow() {
                   {desc}
                 </p>
               </div>
-            </div>
+            </Reveal>
           ))}
         </div>
       </div>

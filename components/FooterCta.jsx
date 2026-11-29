@@ -1,10 +1,11 @@
 import WhatsAppIcon from "./WhatsAppIcon";
+import Reveal from "./Reveal";
 import { site, waLink } from "@/data/site";
 
 export default function FooterCta() {
   return (
     <div className="bg-gradient-to-r from-[#0273CF] to-[#0237B9] py-8">
-      <div className="mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-4 px-5 sm:px-6 md:flex-row md:items-center md:gap-6 md:px-8">
+      <Reveal className="mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-4 px-5 sm:px-6 md:flex-row md:items-center md:gap-6 md:px-8">
         <div>
           <h3 className="font-display text-[19px] font-extrabold text-white sm:text-[20px]">
             Masih bingung memulai skripsi?
@@ -22,7 +23,7 @@ export default function FooterCta() {
           <WhatsAppIcon className="h-4 w-4" />
           Konsultasi via WhatsApp
         </a>
-      </div>
+      </Reveal>
     </div>
   );
 }

@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import FooterCta from "@/components/FooterCta";
 import Footer from "@/components/Footer";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
+import Reveal from "@/components/Reveal";
 import { whyUs, heroStats, consultant } from "@/data/content";
 import { site, waLink } from "@/data/site";
 
@@ -17,14 +18,14 @@ export default function TentangPage() {
       <Header />
       <main>
         <section className="mx-auto max-w-[840px] px-5 py-12 sm:px-6 sm:py-14 md:px-8">
-          <p className="flex items-center gap-2 text-[14px] font-bold uppercase tracking-[.08em] text-blue-600">
+          <p className="flex items-center gap-2 text-[14px] font-bold uppercase tracking-[.08em] text-blue-600 enter-up">
             <span className="inline-block h-[3px] w-[22px] rounded bg-gold" />
             Tentang Kami
           </p>
-          <h1 className="mt-2 font-display text-[28px] font-extrabold tracking-tight text-navy-900 sm:text-[34px]">
+          <h1 className="mt-2 font-display text-[28px] font-extrabold tracking-tight text-navy-900 sm:text-[34px] enter-up enter-d1">
             Partner Akademik untuk Perjalanan Skripsi Anda
           </h1>
-          <p className="mt-4 max-w-[620px] text-[16px] leading-relaxed text-ink-soft">
+          <p className="mt-4 max-w-[620px] text-[16px] leading-relaxed text-ink-soft enter-up enter-d2">
             {site.name} hadir untuk mahasiswa yang butuh arah yang jelas dalam
             mengerjakan penelitian — mulai dari menentukan judul, menyusun
             proposal, mengolah data, sampai siap menghadapi sidang. Kami
@@ -32,7 +33,7 @@ export default function TentangPage() {
             bukan sekadar menyerahkan dan menerima hasil jadi.
           </p>
 
-          <div className="mt-8 grid grid-cols-1 divide-y divide-line rounded-xl border border-line px-4 py-1 sm:grid-cols-3 sm:divide-x sm:divide-y-0 sm:px-0 sm:py-5">
+          <div className="mt-8 grid grid-cols-1 divide-y divide-line rounded-xl border border-line px-4 py-1 enter-up enter-d3 sm:grid-cols-3 sm:divide-x sm:divide-y-0 sm:px-0 sm:py-5">
             {heroStats.map(({ icon: Icon, num, label }) => (
               <div
                 key={label}
@@ -55,7 +56,7 @@ export default function TentangPage() {
         </section>
 
         <section className="border-y border-line bg-blue-50 py-12 sm:py-14">
-          <div className="mx-auto max-w-[840px] px-5 sm:px-6 md:px-8">
+          <Reveal className="mx-auto max-w-[840px] px-5 sm:px-6 md:px-8">
             <h2 className="font-display text-[20px] font-extrabold text-navy-900 sm:text-[24px]">
               Prinsip Kami
             </h2>
@@ -79,10 +80,10 @@ export default function TentangPage() {
                 </div>
               ))}
             </div>
-          </div>
+          </Reveal>
         </section>
 
-        <section className="mx-auto max-w-[840px] px-5 py-12 sm:px-6 sm:py-14 md:px-8">
+        <Reveal as="section" className="mx-auto max-w-[840px] px-5 py-12 sm:px-6 sm:py-14 md:px-8">
           <h2 className="font-display text-[20px] font-extrabold text-navy-900 sm:text-[24px]">
             Konsultan Akademik
           </h2>
@@ -110,9 +111,9 @@ export default function TentangPage() {
               </p>
             </div>
           </div>
-        </section>
+        </Reveal>
 
-        <section className="mx-auto max-w-[840px] px-5 pb-14 sm:px-6 sm:pb-16 md:px-8">
+        <Reveal as="section" direction="right" className="mx-auto max-w-[840px] px-5 pb-14 sm:px-6 sm:pb-16 md:px-8">
           <div className="flex flex-col items-start gap-4 rounded-xl bg-navy-900 p-7 text-white sm:flex-row sm:items-center sm:justify-between sm:p-8">
             <div>
               <h2 className="font-display text-[18px] font-extrabold sm:text-[20px]">
@@ -127,13 +128,13 @@ export default function TentangPage() {
               href={waLink(`Halo ${site.name}, saya ingin kenal lebih dekat dengan layanan Anda.`)}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-[10px] bg-white px-5 py-3 text-[14px] font-bold text-navy-800 hover:bg-blue-100 sm:w-auto"
+              className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 whitespace-nowrap rounded-[10px] bg-white px-5 py-3 text-[14px] font-bold text-navy-800 hover:bg-blue-100 sm:w-auto"
             >
               <WhatsAppIcon className="h-4 w-4" />
               Konsultasi Sekarang
             </a>
           </div>
-        </section>
+        </Reveal>
       </main>
       <FooterCta />
       <Footer />

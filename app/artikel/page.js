@@ -4,6 +4,7 @@ import { BookOpen, Activity, PenLine, Laptop, ArrowRight } from "lucide-react";
 import Header from "@/components/Header";
 import FooterCta from "@/components/FooterCta";
 import Footer from "@/components/Footer";
+import Reveal from "@/components/Reveal";
 import { getAllArticles } from "@/lib/sanity/articles";
 import { urlFor } from "@/lib/sanity/image";
 import { site } from "@/data/site";
@@ -24,14 +25,14 @@ export default async function ArtikelListPage() {
     <>
       <Header />
       <main className="mx-auto max-w-[900px] px-5 py-14 sm:px-6 sm:py-16 md:px-8">
-        <p className="flex items-center gap-2 text-[14px] font-bold uppercase tracking-[.08em] text-blue-600">
+        <p className="flex items-center gap-2 text-[14px] font-bold uppercase tracking-[.08em] text-blue-600 enter-up">
           <span className="inline-block h-[3px] w-[22px] rounded bg-gold" />
           Artikel
         </p>
-        <h1 className="mt-2 font-display text-[28px] font-extrabold tracking-tight text-navy-900 sm:text-[34px]">
+        <h1 className="mt-2 font-display text-[28px] font-extrabold tracking-tight text-navy-900 sm:text-[34px] enter-up enter-d1">
           Artikel {site.name}
         </h1>
-        <p className="mt-3 max-w-[560px] text-[16px] leading-relaxed text-ink-soft">
+        <p className="mt-3 max-w-[560px] text-[16px] leading-relaxed text-ink-soft enter-up enter-d2">
           Tips dan panduan seputar penelitian, penyusunan skripsi, hingga
           persiapan sidang.
         </p>
@@ -41,10 +42,10 @@ export default async function ArtikelListPage() {
             const Icon = thumbIcons[i % thumbIcons.length];
             const imgSrc = a.mainImage ? urlFor(a.mainImage)?.width(600).height(340).url() : null;
             return (
+              <Reveal key={a.slug} delay={(i % 2) * 90} className="h-full">
               <Link
-                key={a.slug}
                 href={`/artikel/${a.slug}`}
-                className="group overflow-hidden rounded-xl border border-line transition-all hover:-translate-y-1 hover:shadow-card"
+                className="group block h-full overflow-hidden rounded-xl border border-line transition-all hover:-translate-y-1 hover:shadow-card"
               >
                 <div className="relative flex h-[130px] items-center justify-center overflow-hidden bg-gradient-to-br from-blue-100 to-[#dbe9fa] text-blue-600">
                   {imgSrc ? (
@@ -77,6 +78,7 @@ export default async function ArtikelListPage() {
                   </div>
                 </div>
               </Link>
+              </Reveal>
             );
           })}
         </div>

@@ -1,16 +1,20 @@
+import Reveal from "./Reveal";
 import { whyUs } from "@/data/content";
 
 export default function WhyChooseUs() {
   return (
     <section className="border-y border-line bg-blue-50 py-10 sm:py-12 md:py-[52px]">
       <div className="mx-auto max-w-[1200px] px-5 sm:px-6 md:px-8">
-        <h2 className="text-center font-display text-[20px] font-extrabold text-navy-900 sm:text-[24px]">
-          Mengapa Memilih Kami?
-        </h2>
+        <Reveal>
+          <h2 className="text-center font-display text-[20px] font-extrabold text-navy-900 sm:text-[24px]">
+            Mengapa Memilih Kami?
+          </h2>
+        </Reveal>
         <div className="mt-6 grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3 md:mt-9 md:grid-cols-5 md:gap-6">
           {whyUs.map(({ icon: Icon, title, desc }, i) => (
-            <div
+            <Reveal
               key={title}
+              delay={(i % 5) * 70}
               className={`flex flex-col gap-3 ${
                 i === whyUs.length - 1 ? "col-span-2 sm:col-span-1" : ""
               }`}
@@ -22,7 +26,7 @@ export default function WhyChooseUs() {
                 {title}
               </h3>
               <p className="text-[14px] leading-relaxed text-ink-soft">{desc}</p>
-            </div>
+            </Reveal>
           ))}
         </div>
       </div>

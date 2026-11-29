@@ -2,6 +2,7 @@ import Link from "next/link";
 import { BookOpen, Activity, PenLine, Laptop } from "lucide-react";
 import { getAllArticles } from "@/lib/sanity/articles";
 import FaqAccordion from "./FaqAccordion";
+import Reveal from "./Reveal";
 
 const thumbIcons = [PenLine, Activity, Laptop, BookOpen];
 
@@ -11,14 +12,14 @@ export default async function ArticlesFaq() {
   return (
     <section id="artikel" className="pb-14 sm:pb-16 md:pb-20">
       <div className="mx-auto grid max-w-[1200px] grid-cols-1 gap-10 px-5 sm:px-6 md:grid-cols-[1.55fr_1fr] md:gap-11 md:px-8">
-        <div>
-          <div className="mb-5 flex flex-wrap items-baseline justify-between gap-3 md:mb-[22px]">
+        <Reveal direction="left">
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-x-3 md:mb-[22px]">
             <h2 className="font-display text-[20px] font-extrabold text-navy-900 sm:text-[24px]">
               Artikel Terbaru
             </h2>
             <Link
               href="/artikel"
-              className="text-[14px] font-bold text-blue-600 whitespace-nowrap"
+              className="inline-flex min-h-[44px] items-center whitespace-nowrap text-[14px] font-bold text-blue-600"
             >
               Lihat Semua Artikel &rarr;
             </Link>
@@ -47,18 +48,17 @@ export default async function ArticlesFaq() {
               );
             })}
           </div>
-        </div>
+        </Reveal>
 
-        <div>
+        <Reveal direction="right" delay={120}>
           <div className="mb-5 md:mb-[22px]">
             <h2 className="font-display text-[20px] font-extrabold text-navy-900 sm:text-[24px]">
               Pertanyaan yang Sering Diajukan
             </h2>
           </div>
           <FaqAccordion />
-        </div>
+        </Reveal>
       </div>
     </section>
   );
 }
-
