@@ -20,7 +20,7 @@ export default function Testimonials() {
         <div className="mt-7 grid grid-cols-1 items-stretch gap-6 md:mt-[30px] md:grid-cols-[.9fr_2.4fr]">
           <Reveal
             direction="left"
-            className="flex flex-col justify-between rounded-[18px] bg-navy-800 p-7 text-white"
+            className="flex flex-col justify-between rounded-[18px] bg-brand p-7 text-white"
           >
             <div>
               <div
@@ -29,7 +29,7 @@ export default function Testimonials() {
               >
                 &ldquo;
               </div>
-              <p className="mt-3.5 text-[16px] leading-relaxed text-white/85">
+              <p className="mt-3.5 text-[16px] leading-relaxed text-white/95">
                 Terima kasih kepada semua mahasiswa yang telah percaya dan
                 berhasil menyelesaikan penelitiannya bersama {site.name}.
               </p>

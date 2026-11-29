@@ -9,7 +9,6 @@ import Footer from "@/components/Footer";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { getArticleBySlug, getAllArticles } from "@/lib/sanity/articles";
 import { urlFor } from "@/lib/sanity/image";
-import { articles as fallbackArticles } from "@/data/content";
 import { site, waLink } from "@/data/site";
 
 // Halaman ini di-generate ulang otomatis setiap 60 detik, supaya artikel
@@ -17,10 +16,11 @@ import { site, waLink } from "@/data/site";
 export const revalidate = 60;
 export const dynamicParams = true;
 
-export function generateStaticParams() {
-  // Dipakai saat build supaya artikel bawaan sudah siap sejak awal.
+export async function generateStaticParams() {
+  // Dipakai saat build supaya artikel yang sudah ada siap sejak awal.
   // Artikel baru dari Sanity tetap bisa dibuka berkat dynamicParams di atas.
-  return fallbackArticles.map((a) => ({ slug: a.slug }));
+  const articles = await getAllArticles();
+  return articles.map((a) => ({ slug: a.slug }));
 }
 
 export async function generateMetadata({ params }) {
@@ -88,7 +88,7 @@ export default async function ArtikelDetailPage({ params }) {
             href={waLink(`Halo ${site.name}, saya baru baca artikel "${article.title}" dan ingin konsultasi.`)}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-[44px] items-center gap-2 whitespace-nowrap rounded-[10px] bg-navy-800 px-5 py-2.5 text-[14px] font-bold text-white hover:bg-navy-900"
+            className="inline-flex min-h-[44px] items-center gap-2 whitespace-nowrap rounded-[10px] bg-brand px-5 py-2.5 text-[14px] font-bold text-white transition-[filter] hover:brightness-110"
           >
             <WhatsAppIcon className="h-4 w-4" />
             Konsultasi Sekarang

@@ -29,6 +29,9 @@ module.exports = {
         display: ["var(--font-jakarta)", "sans-serif"],
         body: ["var(--font-inter)", "sans-serif"],
       },
+      backgroundImage: {
+        brand: "linear-gradient(135deg, #0237B9 0%, #0273CF 100%)",
+      },
       boxShadow: {
         card: "0 10px 30px -14px rgba(15,41,71,0.18)",
       },

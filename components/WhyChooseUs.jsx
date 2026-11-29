@@ -19,7 +19,7 @@ export default function WhyChooseUs() {
                 i === whyUs.length - 1 ? "col-span-2 sm:col-span-1" : ""
               }`}
             >
-              <span className="flex h-[46px] w-[46px] items-center justify-center rounded-xl bg-navy-800 text-white">
+              <span className="flex h-[46px] w-[46px] items-center justify-center rounded-xl bg-brand text-white">
                 <Icon className="h-[18px] w-[18px]" />
               </span>
               <h3 className="font-display text-[15px] font-bold text-navy-900">

@@ -31,14 +31,14 @@ export default function Hero() {
               href={waLink(`Halo ${site.name}, saya ingin konsultasi.`)}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[10px] bg-navy-800 px-6 py-3.5 text-[15px] font-bold text-white transition-transform hover:-translate-y-0.5 hover:bg-navy-900"
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[10px] bg-brand px-6 py-3.5 text-[15px] font-bold text-white transition-[transform,filter] hover:-translate-y-0.5 hover:brightness-110"
             >
               <WhatsAppIcon className="h-4 w-4" />
               Konsultasi Sekarang
             </a>
             <a
               href="#layanan"
-              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[10px] border-2 border-navy-800 px-6 py-3.5 text-[15px] font-bold text-navy-800 transition-colors hover:bg-blue-50"
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[10px] border-2 border-[#0237B9] px-6 py-3.5 text-[15px] font-bold text-[#0237B9] transition-colors hover:bg-blue-50"
             >
               Lihat Layanan
             </a>
@@ -68,7 +68,7 @@ export default function Hero() {
             className="absolute right-0 top-0 -z-10 aspect-square w-[88%] max-w-[340px] rounded-full bg-gradient-to-br from-blue-100 to-[#dbe9fa]"
             aria-hidden="true"
           />
-          <div className="relative aspect-[340/410] w-full overflow-hidden rounded-[26px] bg-gradient-to-br from-navy-700 to-navy-900 shadow-card">
+          <div className="relative aspect-[340/410] w-full overflow-hidden rounded-[26px] bg-brand shadow-card">
             <Image
               src="/assets/foto-kholilurrohman.jpg"
               alt={`${consultant.name} — ${consultant.role}`}

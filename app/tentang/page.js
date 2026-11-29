@@ -68,7 +68,7 @@ export default function TentangPage() {
             <div className="mt-7 grid grid-cols-1 gap-6 sm:grid-cols-2">
               {whyUs.map(({ icon: Icon, title, desc }) => (
                 <div key={title} className="flex gap-3.5">
-                  <span className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-[10px] bg-navy-800 text-white">
+                  <span className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-[10px] bg-brand text-white">
                     <Icon className="h-[18px] w-[18px]" />
                   </span>
                   <div>
@@ -114,12 +114,12 @@ export default function TentangPage() {
         </Reveal>
 
         <Reveal as="section" direction="right" className="mx-auto max-w-[840px] px-5 pb-14 sm:px-6 sm:pb-16 md:px-8">
-          <div className="flex flex-col items-start gap-4 rounded-xl bg-navy-900 p-7 text-white sm:flex-row sm:items-center sm:justify-between sm:p-8">
+          <div className="flex flex-col items-start gap-4 rounded-xl bg-brand p-7 text-white sm:flex-row sm:items-center sm:justify-between sm:p-8">
             <div>
               <h2 className="font-display text-[18px] font-extrabold sm:text-[20px]">
                 Ingin ngobrol dulu soal penelitian Anda?
               </h2>
-              <p className="mt-1.5 text-[16px] text-white/75">
+              <p className="mt-1.5 text-[16px] text-white/90">
                 Ceritakan kebutuhan Anda, kami bantu carikan langkah yang
                 paling pas.
               </p>

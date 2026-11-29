@@ -62,7 +62,7 @@ export default function Header() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Konsultasi Sekarang via WhatsApp"
-            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 whitespace-nowrap rounded-[10px] bg-navy-800 px-3 text-[14px] font-bold text-white transition-colors hover:bg-navy-900 sm:gap-2 sm:px-5"
+            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 whitespace-nowrap rounded-[10px] bg-brand px-3 text-[14px] font-bold text-white transition-[filter] hover:brightness-110 sm:gap-2 sm:px-5"
           >
             <WhatsAppIcon className="h-4 w-4 flex-shrink-0" />
             <span className="sm:hidden">Chat</span>

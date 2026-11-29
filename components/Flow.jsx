@@ -4,13 +4,13 @@ import { flowSteps } from "@/data/content";
 
 export default function Flow() {
   return (
-    <section id="tentang" className="bg-navy-900 py-14 text-white sm:py-16 md:py-[70px]">
+    <section id="tentang" className="bg-brand py-14 text-white sm:py-16 md:py-[70px]">
       <div className="mx-auto max-w-[1200px] px-5 sm:px-6 md:px-8">
         <Reveal>
           <h2 className="text-center font-display text-[24px] font-extrabold text-white sm:text-[28px] md:text-[30px]">
             Alur Pendampingan
           </h2>
-          <p className="mt-2.5 text-center text-[16px] text-white/65">
+          <p className="mt-2.5 text-center text-[16px] text-white/90">
             Enam langkah sederhana menuju skripsi yang selesai tepat waktu.
           </p>
         </Reveal>
@@ -48,7 +48,7 @@ export default function Flow() {
                 <h3 className="font-display text-[15px] font-bold text-white">
                   {title}
                 </h3>
-                <p className="mt-1.5 text-[14px] leading-relaxed text-white/70">
+                <p className="mt-1.5 text-[14px] leading-relaxed text-white/90">
                   {desc}
                 </p>
               </div>

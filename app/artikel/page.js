@@ -82,6 +82,11 @@ export default async function ArtikelListPage() {
             );
           })}
         </div>
+        {articles.length === 0 && (
+          <p className="mt-10 text-[16px] text-ink-soft">
+            Artikel akan segera hadir.
+          </p>
+        )}
       </main>
       <FooterCta />
       <Footer />
