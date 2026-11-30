@@ -5,7 +5,7 @@ export const site = {
   name: "Konco Lulus Academy",
   tagline: "Pendampingan Penelitian & Skripsi",
   slogan:
-    "Akademi yang jadi teman kamu saat pusing skripsi, tesis jurnal, tugas kuliah dan ruang bertumbuh untuk meniti kariermu",
+    "Akademi yang jadi teman kamu saat pusing skripsi, tesis, jurnal, tugas kuliah dan ruang bertumbuh untuk meniti kariermu",
   description:
     "Konco Lulus Academy membantu mahasiswa memahami proses penelitian secara sistematis, mulai dari penentuan judul, penyusunan proposal, analisis data, hingga persiapan seminar dan sidang.",
   url: "https://koncolulus.id",

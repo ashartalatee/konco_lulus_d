@@ -14,7 +14,8 @@ export default function WhyChooseUs() {
           {whyUs.map(({ icon: Icon, title, desc }, i) => (
             <Reveal
               key={title}
-              delay={(i % 5) * 70}
+              direction="zoom"
+              delay={(i % 5) * 110}
               className={`flex flex-col gap-3 ${
                 i === whyUs.length - 1 ? "col-span-2 sm:col-span-1" : ""
               }`}

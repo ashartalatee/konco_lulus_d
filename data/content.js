@@ -143,6 +143,7 @@ export const flowSteps = [
 export const testimonials = [
   {
     initials: "SA",
+    photo: "/assets/testimoni/sahrul-al-mubarok.jpg",
     quote:
       "Bimbingannya sangat jelas dan sabar. Saya jadi paham alur penelitian dari awal sampai sidang.",
     name: "Sahrul Al-Mubarok",
@@ -150,6 +151,7 @@ export const testimonials = [
   },
   {
     initials: "AH",
+    photo: "/assets/testimoni/ayatul-husna.jpg",
     quote:
       "Terbantu banget dari penentuan judul sampai analisis data. Hasilnya memuaskan!",
     name: "Ayatul Husna",

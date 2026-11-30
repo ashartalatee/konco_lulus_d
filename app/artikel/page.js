@@ -42,7 +42,7 @@ export default async function ArtikelListPage() {
             const Icon = thumbIcons[i % thumbIcons.length];
             const imgSrc = a.mainImage ? urlFor(a.mainImage)?.width(600).height(340).url() : null;
             return (
-              <Reveal key={a.slug} delay={(i % 2) * 90} className="h-full">
+              <Reveal key={a.slug} direction="zoom" delay={(i % 2) * 120} className="h-full">
               <Link
                 href={`/artikel/${a.slug}`}
                 className="group block h-full overflow-hidden rounded-xl border border-line transition-all hover:-translate-y-1 hover:shadow-card"

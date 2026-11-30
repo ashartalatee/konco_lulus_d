@@ -1,6 +1,7 @@
 import { Plus_Jakarta_Sans, Inter } from "next/font/google";
 import "./globals.css";
 import { site } from "@/data/site";
+import ScrollProgress from "@/components/ScrollProgress";
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -85,6 +86,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="id" className={`${jakarta.variable} ${inter.variable}`}>
       <body className="font-body antialiased">
+        <ScrollProgress />
         {children}
         <script
           type="application/ld+json"

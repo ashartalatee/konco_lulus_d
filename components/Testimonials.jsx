@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Star } from "lucide-react";
 import Reveal from "./Reveal";
 import { testimonials } from "@/data/content";
@@ -49,13 +50,23 @@ export default function Testimonials() {
               <Reveal
                 key={t.name}
                 direction={i % 2 === 0 ? "left" : "right"}
-                delay={(i % 2) * 90}
+                delay={(i % 2) * 130}
                 className="rounded-xl border border-line p-5"
               >
                 <div className="flex items-center gap-3">
-                  <span className="flex h-[42px] w-[42px] flex-shrink-0 items-center justify-center rounded-full bg-blue-100 text-[14px] font-bold text-blue-600">
-                    {t.initials}
-                  </span>
+                  {t.photo ? (
+                    <Image
+                      src={t.photo}
+                      alt={`Foto ${t.name}`}
+                      width={48}
+                      height={48}
+                      className="h-12 w-12 flex-shrink-0 rounded-full object-cover ring-2 ring-blue-100"
+                    />
+                  ) : (
+                    <span className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-full bg-blue-100 text-[14px] font-bold text-blue-600">
+                      {t.initials}
+                    </span>
+                  )}
                   <div className="flex gap-0.5 text-gold" aria-label="Rating 5 dari 5">
                     {Array.from({ length: 5 }).map((_, s) => (
                       <Star key={s} className="h-3 w-3 fill-gold" />

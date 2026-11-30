@@ -83,7 +83,7 @@ export default function TentangPage() {
           </Reveal>
         </section>
 
-        <Reveal as="section" className="mx-auto max-w-[840px] px-5 py-12 sm:px-6 sm:py-14 md:px-8">
+        <Reveal as="section" direction="left" className="mx-auto max-w-[840px] px-5 py-12 sm:px-6 sm:py-14 md:px-8">
           <h2 className="font-display text-[20px] font-extrabold text-navy-900 sm:text-[24px]">
             Konsultan Akademik
           </h2>
@@ -113,7 +113,7 @@ export default function TentangPage() {
           </div>
         </Reveal>
 
-        <Reveal as="section" direction="right" className="mx-auto max-w-[840px] px-5 pb-14 sm:px-6 sm:pb-16 md:px-8">
+        <Reveal as="section" direction="zoom" className="mx-auto max-w-[840px] px-5 pb-14 sm:px-6 sm:pb-16 md:px-8">
           <div className="flex flex-col items-start gap-4 rounded-xl bg-brand p-7 text-white sm:flex-row sm:items-center sm:justify-between sm:p-8">
             <div>
               <h2 className="font-display text-[18px] font-extrabold sm:text-[20px]">

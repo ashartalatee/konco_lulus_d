@@ -19,10 +19,10 @@ export default function Hero() {
       />
       <div className="mx-auto grid max-w-[1200px] grid-cols-1 items-center gap-8 px-5 sm:px-6 md:grid-cols-[1.05fr_.95fr] md:gap-12 md:px-8">
         <div>
-          <h1 className="font-display text-[29px] font-extrabold leading-[1.18] tracking-tight text-navy-900 sm:text-[38px] md:text-[47px] md:leading-[1.12] enter-up">
-            Pendampingan Penelitian &amp; Skripsi Secara Profesional
+          <h1 className="font-display text-[29px] font-extrabold leading-[1.18] tracking-tight text-navy-900 sm:text-[38px] md:text-[47px] md:leading-[1.12] enter-left">
+            Teman kamu menulis, meneliti &amp; bertumbuh
           </h1>
-          <p className="mt-5 max-w-[500px] text-[16px] leading-relaxed text-ink-soft sm:text-[16.5px] enter-up enter-d1">
+          <p className="mt-5 max-w-[500px] text-[16px] leading-relaxed text-ink-soft sm:text-[16.5px] enter-left enter-d1">
             {site.slogan}
           </p>
 
@@ -74,11 +74,11 @@ export default function Hero() {
               alt={`${consultant.name} — ${consultant.role}`}
               fill
               sizes="(max-width: 768px) 90vw, 340px"
-              className="object-cover object-[center_18%]"
+              className="object-cover object-[center_18%] image-settle"
               priority
             />
           </div>
-          <div className="absolute bottom-5 right-0 z-10 flex w-[min(260px,82%)] items-center gap-3 rounded-[14px] bg-white p-3.5 shadow-card">
+          <div className="absolute bottom-5 right-0 z-10 flex w-[min(260px,82%)] items-center gap-3 rounded-[14px] bg-white p-3.5 shadow-card enter-float">
             <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full bg-blue-100 text-blue-600">
               <svg viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor">
                 <path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-4.4 0-8 2.24-8 5v1a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-1c0-2.76-3.6-5-8-5z" />

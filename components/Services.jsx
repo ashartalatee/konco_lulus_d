@@ -17,9 +17,14 @@ export default function Services() {
 
         <div id="harga" className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 md:mt-11 md:grid-cols-3 md:gap-6">
           {services.map(({ icon: Icon, title, desc, priceLabel, price }, i) => (
-            <Reveal key={title} delay={(i % 3) * 90} className="h-full">
-              <div className="h-full rounded-[18px] border border-line px-6 py-7 text-center transition-all hover:-translate-y-1 hover:border-transparent hover:shadow-card sm:px-7 sm:py-[30px]">
-                <span className="mx-auto mb-4 flex h-[58px] w-[58px] items-center justify-center rounded-full bg-blue-100 text-blue-600">
+            <Reveal
+              key={title}
+              direction={["left", "up", "right"][i % 3]}
+              delay={(i % 3) * 110}
+              className="h-full"
+            >
+              <div className="group h-full rounded-[18px] border border-line px-6 py-7 text-center transition-all hover:-translate-y-1 hover:border-transparent hover:shadow-card sm:px-7 sm:py-[30px]">
+                <span className="mx-auto mb-4 flex h-[58px] w-[58px] items-center justify-center rounded-full bg-blue-100 text-blue-600 transition-transform duration-300 group-hover:scale-110">
                   <Icon className="h-6 w-6" />
                 </span>
                 <h3 className="font-display text-[16.5px] font-bold text-navy-900 sm:text-[17px]">

@@ -16,7 +16,9 @@ export default function Flow() {
         </Reveal>
 
         <div className="relative mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 md:mt-[50px] md:grid-cols-3 lg:grid-cols-6 lg:gap-y-0">
-          <div
+          <Reveal
+            direction="draw"
+            delay={250}
             className="absolute left-[8%] right-[8%] top-[29px] hidden h-px lg:block"
             style={{
               backgroundImage:
@@ -29,7 +31,8 @@ export default function Flow() {
           {flowSteps.map(({ icon: Icon, title, desc }, i) => (
             <Reveal
               key={title}
-              delay={(i % 6) * 80}
+              direction="zoom"
+              delay={(i % 6) * 120}
               className="relative flex items-start gap-4 px-1 text-left sm:block sm:px-2.5 sm:text-center"
             >
               <div className="flex flex-shrink-0 items-center gap-2.5 sm:block">
