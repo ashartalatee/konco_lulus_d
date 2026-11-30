@@ -90,7 +90,7 @@ export default function TentangPage() {
           <div className="mt-6 flex flex-col items-start gap-5 rounded-xl border border-line p-5 sm:flex-row sm:items-center sm:p-6">
             <div className="relative h-20 w-20 flex-shrink-0 overflow-hidden rounded-full">
               <Image
-                src="/assets/konsultan.jpg"
+                src="/assets/kholilurrohman.jpg"
                 alt={consultant.name}
                 fill
                 sizes="80px"
