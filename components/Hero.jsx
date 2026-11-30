@@ -70,7 +70,7 @@ export default function Hero() {
           />
           <div className="relative aspect-[340/410] w-full overflow-hidden rounded-[26px] bg-brand shadow-card">
             <Image
-              src="/assets/foto-kholilurrohman.jpg"
+              src="/assets/kholilurrohman.jpg"
               alt={`${consultant.name} — ${consultant.role}`}
               fill
               sizes="(max-width: 768px) 90vw, 340px"
