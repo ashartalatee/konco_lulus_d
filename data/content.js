@@ -159,6 +159,7 @@ export const testimonials = [
   },
   {
     initials: "RM",
+    photo: "/assets/testimoni/rizalatul-mufida.jpg",
     quote:
       "Simulasi sidangnya sangat membantu, jadi lebih percaya diri saat menghadapi dosen.",
     name: "Rizalatul Mufida",
@@ -166,6 +167,7 @@ export const testimonials = [
   },
   {
     initials: "AS",
+    photo: "/assets/testimoni/ari-setiawan.jpg",
     quote: "Pelayanannya cepat, profesional, dan selalu dibimbing sampai tuntas.",
     name: "Ari Setiawan",
     role: "Manajemen, UT Malang",
